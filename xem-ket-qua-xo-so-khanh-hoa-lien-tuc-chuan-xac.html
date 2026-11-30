@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xem Kết Quả Xổ Số Khánh Hòa Liên Tục Chuẩn Xác - Michael Ryan</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fefce8',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                            700: '#a16207',
+                            900: '#713f12',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        glow: {
+                            '0%': { boxShadow: '0 0 15px rgba(245, 158, 11, 0.3)' },
+                            '100%': { boxShadow: '0 0 30px rgba(245, 158, 11, 0.8)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #020617;
+            color: #f8fafc;
+        }
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(51, 65, 85, 0.6);
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.5);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(51, 65, 85, 0.5);
+        }
+        .glass-card:hover {
+            border-color: rgba(245, 158, 11, 0.5);
+        }
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #fef08a 0%, #f59e0b 50%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #020617;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #334155;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-amber-500 selection:text-slate-950">
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-40 w-full glass-panel border-b border-slate-800/80 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logo & Brand -->
+                <a href="https://michaelryan035.web.app/" class="flex items-center gap-3.5 group">
+                    <div class="relative">
+                        <img src="https://sf-static.upanhlaylink.com/img/image_2026100959b871c14827a471570188c38fe7108c.jpg" 
+                             alt="Michael Ryan" 
+                             class="w-11 h-11 rounded-full object-cover border-2 border-amber-500/80 group-hover:scale-105 transition-transform duration-300 shadow-lg shadow-amber-500/20">
+                        <span class="absolute bottom-0 right-0 w-3 h-3 bg-emerald-500 border-2 border-slate-950 rounded-full"></span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-lg font-bold tracking-tight text-white group-hover:text-amber-400 transition-colors">Michael Ryan</span>
+                        <span class="text-xs text-slate-400 flex items-center gap-1">
+                            <i class="fa-solid fa-circle-check text-amber-400 text-[10px]"></i> Blog Cá Nhân & Tra cứu KQXS
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-1 bg-slate-900/60 p-1.5 rounded-full border border-slate-800">
+                    <a href="https://michaelryan035.web.app/" class="px-4 py-2 text-sm font-medium text-slate-950 bg-amber-400 rounded-full shadow-sm shadow-amber-500/30 font-semibold">Trang chủ</a>
+                    <a href="#bai-viet-chi-tiet" class="px-4 py-2 text-sm font-medium text-slate-300 hover:text-white rounded-full transition">Bài viết</a>
+                    <a href="#bai-viet-lien-quan" class="px-4 py-2 text-sm font-medium text-slate-300 hover:text-white rounded-full transition">Liên quan</a>
+                </nav>
+
+                <!-- Mobile menu button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 hover:text-white focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800 bg-slate-950/95 px-4 pt-3 pb-6 space-y-3">
+            <a href="https://michaelryan035.web.app/" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-950 bg-amber-400 font-semibold">Trang chủ</a>
+            <a href="#bai-viet-chi-tiet" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-900">Bài viết</a>
+            <a href="#bai-viet-lien-quan" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-900">Bài viết liên quan</a>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12" id="trang-chu">
+
+        <!-- Hero Banner Section -->
+        <section class="relative rounded-3xl overflow-hidden glass-panel border border-slate-800/80 shadow-2xl">
+            <div class="relative h-64 sm:h-80 md:h-[360px] w-full overflow-hidden">
+                <img src="https://sf-static.upanhlaylink.com/img/image_202610090b1ade2dcc4db84c8906a1cf7f676667.jpg" 
+                     alt="Michael Ryan Banner" 
+                     class="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-1000">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
+                <div class="absolute inset-0 bg-amber-950/10 mix-blend-overlay"></div>
+            </div>
+
+            <div class="relative px-6 pb-8 pt-0 sm:px-10 flex flex-col md:flex-row items-center md:items-end gap-6 -mt-20 sm:-mt-24">
+                <div class="relative group flex-shrink-0">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-amber-500 via-yellow-500 to-amber-600 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse-slow"></div>
+                    <img src="https://sf-static.upanhlaylink.com/img/image_2026100959b871c14827a471570188c38fe7108c.jpg" 
+                         alt="Michael Ryan Avatar" 
+                         class="relative w-32 h-32 sm:w-36 sm:h-36 rounded-full object-cover border-4 border-slate-950 shadow-2xl">
+                    <span class="absolute bottom-2 right-2 w-6 h-6 bg-emerald-500 border-4 border-slate-950 rounded-full flex items-center justify-center text-[10px] text-white font-bold" title="Trực tuyến">
+                        <i class="fa-solid fa-check"></i>
+                    </span>
+                </div>
+
+                <div class="flex-1 text-center md:text-left space-y-2">
+                    <div class="flex flex-wrap items-center justify-center md:justify-start gap-2">
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20 backdrop-blur-md">
+                            <i class="fa-solid fa-calendar-days mr-1"></i> Mở Thưởng Thứ Tư & Chủ Nhật
+                        </span>
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20 backdrop-blur-md">
+                            <i class="fa-solid fa-clock mr-1"></i> 17h15 - 17h35
+                        </span>
+                    </div>
+
+                    <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">
+                        Xem Kết Quả Xổ Số Khánh Hòa Liên Tục Chuẩn Xác
+                    </h1>
+                    
+                    <p class="text-slate-300 text-sm sm:text-base max-w-2xl font-normal leading-relaxed">
+                        Góc chia sẻ thông tin tra cứu XSKH nhanh chóng, mượt mà trên điện thoại cùng cơ cấu giải thưởng chi tiết dành cho bà con.
+                    </p>
+                </div>
+
+                <div class="flex items-center gap-3 w-full md:w-auto justify-center">
+                    <a href="https://michaelryan035.web.app/" class="px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700/80 text-xs font-semibold text-slate-200 hover:text-white hover:border-slate-500 transition flex items-center gap-2">
+                        <i class="fa-solid fa-house text-amber-400"></i>
+                        <span>Trang chủ</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Article & Sidebar Grid -->
+        <section id="bai-viet-chi-tiet" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            
+            <!-- Main Article Content (8 Cols) -->
+            <article class="lg:col-span-8 glass-panel rounded-3xl p-6 sm:p-10 border border-slate-800/80 space-y-6 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+                <!-- Article Meta -->
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/80 pb-4 text-xs text-slate-400">
+                    <div class="flex items-center gap-2">
+                        <span class="px-2.5 py-1 rounded-md bg-amber-500/10 text-amber-400 font-semibold border border-amber-500/20">Xổ Số Miền Trung</span>
+                        <span>•</span>
+                        <span>Cập nhật: 30/11/2026</span>
+                    </div>
+                    <span>Tác giả: <strong class="text-white">Michael Ryan</strong></span>
+                </div>
+
+                <!-- Body Paragraphs -->
+                <div class="space-y-5 text-slate-200 text-base sm:text-[17px] leading-relaxed font-normal">
+                    <p class="first-letter:text-5xl first-letter:font-extrabold first-letter:text-amber-400 first-letter:mr-3 first-letter:float-left first-letter:leading-none">
+                        Chào bà con, trong nhịp sống hiện đại ngày nay, việc theo dõi kết quả xổ số kiến thiết đã trở nên đơn giản và thuận tiện hơn bao giờ hết nhờ vào sự phát triển của công nghệ số. Đặc biệt đối với những ai yêu mến đài Khánh Hòa, việc nắm bắt thông tin nhanh chóng vào mỗi buổi chiều không chỉ là thói quen mà còn là một phần niềm vui nhỏ bé sau những giờ lao động hăng say.
+                    </p>
+
+                    <p>
+                        Bài viết này sẽ giúp bà con hiểu rõ hơn về cách thức theo dõi kết quả <a href="https://xosodaiphat.com/xskh-xo-so-khanh-hoa.html" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline decoration-amber-500/50 underline-offset-4 font-semibold transition">xổ số kiến thiết khánh hòa</a> một cách liên tục, mượt mà và hiệu quả nhất ngay trên chiếc điện thoại thông minh của mình.
+                    </p>
+
+                    <!-- H2 Section 1 -->
+                    <h2 class="text-xl sm:text-2xl font-bold text-white pt-4 border-t border-slate-800/80 flex items-center gap-2.5">
+                        <span class="w-1.5 h-6 bg-amber-400 rounded-full inline-block"></span>
+                        Lịch mở thưởng và khung giờ quay thưởng Xổ số Khánh Hòa
+                    </h2>
+
+                    <h3 class="text-lg font-semibold text-amber-300">Thời gian quay số định kỳ</h3>
+                    <p>
+                        Để không bỏ lỡ bất kỳ khoảnh khắc hồi hộp nào, bà con cần nhớ rõ khung giờ vàng của Xổ số miền Trung nói chung và đài Khánh Hòa nói riêng. Quá trình quay số mở thưởng sẽ được diễn ra trong khoảng thời gian từ 17h15 đến 17h35.
+                    </p>
+
+                    <!-- Image 1 -->
+                    <figure class="my-6 rounded-2xl overflow-hidden bg-slate-900/90 border border-slate-800 p-3 shadow-xl">
+                        <img src="https://cdn.upanhlaylink.com/i/MWlEA6Fk.png" alt="image.png" class="w-full h-auto rounded-xl object-cover">
+                        <figcaption class="text-center text-xs text-slate-400 mt-3 italic">
+                            (Nguồn: Internet)
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        Đây là thời điểm mà các bảng kết quả bắt đầu được hiển thị từng giải một, giúp bà con dễ dàng theo dõi và đối chiếu với tấm vé trên tay.
+                    </p>
+
+                    <h3 class="text-lg font-semibold text-amber-300">Các ngày trong tuần có lịch mở thưởng</h3>
+                    <p>
+                        Theo quy định của <a href="https://xosodaiphat.com/xsmt-xo-so-mien-trung.html" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline decoration-amber-500/50 underline-offset-4 font-semibold transition">xổ số đài miền trung</a>, đài Khánh Hòa có lịch mở thưởng định kỳ vào 2 ngày trong tuần để phục vụ nhu cầu của bà con. Cụ thể, lịch mở thưởng diễn ra vào ngày Thứ Tư và ngày Chủ Nhật hàng tuần.
+                    </p>
+                    <p>
+                        Việc có hai kỳ mở thưởng cách nhau vài ngày giúp bà con có thêm nhiều cơ hội tham gia đóng góp cho quỹ phúc lợi xã hội của tỉnh nhà qua những tấm vé số hợp pháp.
+                    </p>
+
+                    <!-- H2 Section 2 -->
+                    <h2 class="text-xl sm:text-2xl font-bold text-white pt-4 border-t border-slate-800/80 flex items-center gap-2.5">
+                        <span class="w-1.5 h-6 bg-amber-400 rounded-full inline-block"></span>
+                        Trải nghiệm theo dõi kết quả trực tuyến mượt mà
+                    </h2>
+
+                    <h3 class="text-lg font-semibold text-amber-300">Công nghệ số nâng tầm trải nghiệm người dùng</h3>
+                    <p>
+                        Hiện nay, thay vì phải chờ đợi chương trình tối hay tìm đến các đại lý vé số để xem bảng kết quả in sẵn, bà con hoàn toàn có thể sử dụng điện thoại để cập nhật nhanh chóng, chuẩn xác và tiện lợi tại trang web Xổ số Đại Phát. Giao diện của trang web được thiết kế tối ưu cho các thiết bị di động, mang lại cảm giác chạm và lướt vô cùng thông minh.
+                    </p>
+                    <p>
+                        Bà con chỉ cần vuốt nhẹ màn hình là toàn bộ dãy số trúng thưởng của nhiều kỳ trước đó cũng hiển thị rõ nét, không gây mỏi mắt hay lóa hình.
+                    </p>
+
+                    <h3 class="text-lg font-semibold text-amber-300">Tốc độ tải kết quả và sự tiện lợi</h3>
+                    <p>
+                        Một trong những ưu điểm lớn nhất khi xem trực tuyến chính là tốc độ. Khi tiếng còi hiệu bắt đầu vang lên tại trường quay, các con số sẽ lần lượt xuất hiện trên màn hình điện thoại của bà con gần như cùng lúc.
+                    </p>
+                    <p>
+                        Trang web được tinh chỉnh để hoạt động ổn định, tránh tình trạng giật lag ngay cả khi có lượng lớn người truy cập cùng lúc vào khung giờ cao điểm 17h15. Điều này giúp bà con duy trì được tâm lý thoải mái và tận hưởng trọn vẹn trải nghiệm hồi hộp khi chờ đợi từng con số cuối cùng.
+                    </p>
+
+                    <!-- Image 2 -->
+                    <figure class="my-6 rounded-2xl overflow-hidden bg-slate-900/90 border border-slate-800 p-3 shadow-xl">
+                        <img src="https://cdn.upanhlaylink.com/i/IMo7lXbB.png" alt="image.png" class="w-full h-auto rounded-xl object-cover">
+                        <figcaption class="text-center text-xs text-slate-400 mt-3 italic">
+                            (Xố số Khánh Hòa ngày 30/11/2026 - Nguồn ảnh: Xổ số Đại Phát)
+                        </figcaption>
+                    </figure>
+
+                    <!-- H2 Section 3 -->
+                    <h2 class="text-xl sm:text-2xl font-bold text-white pt-4 border-t border-slate-800/80 flex items-center gap-2.5">
+                        <span class="w-1.5 h-6 bg-amber-400 rounded-full inline-block"></span>
+                        Chi tiết cơ cấu giải thưởng của Xổ số Miền Trung đài Khánh Hòa
+                    </h2>
+
+                    <h3 class="text-lg font-semibold text-amber-300">Danh sách các hạng giải thưởng</h3>
+                    <p>
+                        Xổ số Khánh Hòa sử dụng loại vé mệnh giá 10.000 VNĐ với bộ số gồm 6 chữ số. Tổng cộng có 18 lần quay thưởng cho mỗi kỳ mở thưởng. Dưới đây là danh sách chi tiết các hạng giải mà bà con có cơ hội nhận được:
+                    </p>
+
+                    <div class="rounded-2xl bg-slate-900/80 border border-slate-800 p-5 space-y-2.5 text-sm sm:text-base">
+                        <ol class="list-decimal list-inside space-y-2 text-slate-200">
+                            <li><strong class="text-amber-400">Giải Đặc biệt:</strong> Có 01 giải duy nhất với giá trị lên đến <span class="font-bold text-white">2.000.000.000 VNĐ</span> cho mỗi kỳ mở thưởng.</li>
+                            <li><strong class="text-amber-300">Giải Nhất:</strong> Có 10 giải, mỗi giải trị giá <span class="font-semibold text-white">30.000.000 VNĐ</span>.</li>
+                            <li><strong class="text-amber-300">Giải Nhì:</strong> Có 10 giải, mỗi giải trị giá <span class="font-semibold text-white">15.000.000 VNĐ</span>.</li>
+                            <li><strong class="text-amber-300">Giải Ba:</strong> Có 20 giải, mỗi giải trị giá <span class="font-semibold text-white">10.000.000 VNĐ</span>.</li>
+                            <li><strong class="text-amber-300">Giải Tư:</strong> Có 70 giải, mỗi giải trị giá <span class="font-semibold text-white">3.000.000 VNĐ</span>.</li>
+                            <li><strong class="text-amber-300">Giải Năm:</strong> Có 100 giải, mỗi giải trị giá <span class="font-semibold text-white">1.000.000 VNĐ</span>.</li>
+                            <li><strong class="text-amber-300">Giải Sáu:</strong> Có 300 giải, mỗi giải trị giá <span class="font-semibold text-white">400.000 VNĐ</span>.</li>
+                            <li><strong class="text-amber-300">Giải Bảy:</strong> Có 1000 giải, mỗi giải trị giá <span class="font-semibold text-white">200.000 VNĐ</span>.</li>
+                            <li><strong class="text-amber-300">Giải Tám:</strong> Có 10.000 giải, mỗi giải trị giá <span class="font-semibold text-white">100.000 VNĐ</span>.</li>
+                        </ol>
+                    </div>
+
+                    <h3 class="text-lg font-semibold text-amber-300">Các hạng giải phụ và khuyến khích</h3>
+                    <p>
+                        Ngoài các giải chính nêu trên, xổ số miền Trung còn có những giải thưởng hấp dẫn khác dành cho những tấm vé số có sự sai lệch nhỏ so với giải đặc biệt:
+                    </p>
+                    <div class="rounded-2xl bg-slate-900/80 border border-amber-500/20 p-5 space-y-2.5 text-sm sm:text-base">
+                        <ol class="list-decimal list-inside space-y-2 text-slate-200">
+                            <li><strong class="text-amber-400">Giải Phụ Đặc biệt:</strong> Có 09 giải, mỗi giải trị giá <span class="font-bold text-white">50.000.000 VNĐ</span> dành cho những vé chỉ sai chữ số đầu tiên nhưng trùng 5 chữ số còn lại của giải đặc biệt.</li>
+                            <li><strong class="text-amber-400">Giải Khuyến khích:</strong> Có 45 giải, mỗi giải trị giá <span class="font-bold text-white">6.000.000 VNĐ</span> dành cho những vé trùng chữ số đầu tiên và sai 01 chữ số ở bất kỳ vị trí nào trong 5 chữ số còn lại của giải đặc biệt.</li>
+                        </ol>
+                    </div>
+
+                    <!-- H2 Section 4 -->
+                    <h2 class="text-xl sm:text-2xl font-bold text-white pt-4 border-t border-slate-800/80 flex items-center gap-2.5">
+                        <span class="w-1.5 h-6 bg-amber-400 rounded-full inline-block"></span>
+                        Địa chỉ Công ty Xổ số kiến thiết và ý nghĩa xã hội
+                    </h2>
+
+                    <h3 class="text-lg font-semibold text-amber-300">Thông tin liên hệ trụ sở chính</h3>
+                    <p>
+                        Khi bà con có kết quả trùng khớp với các dãy số trên và đạt đủ điều kiện nhận thưởng, bà con có thể liên hệ trực tiếp với đơn vị phát hành để làm thủ tục. Công ty Xổ số kiến thiết Khánh Hòa có trụ sở đặt tại: <strong class="text-white">Số 03 Yersin, Phường Nha Trang, Tỉnh Khánh Hòa</strong>.
+                    </p>
+                    <p>
+                        Đây là địa chỉ tin cậy để bà con thực hiện các giao dịch đổi thưởng và nhận được sự hướng dẫn tận tình từ đội ngũ nhân viên chuyên nghiệp.
+                    </p>
+
+                    <h3 class="text-lg font-semibold text-amber-300">Tinh thần ích nước lợi nhà</h3>
+                    <p>
+                        Tham gia xổ số kiến thiết truyền thống không chỉ đơn thuần là tìm kiếm niềm vui cá nhân mà còn là một hành động đóng góp thiết thực cho cộng đồng. Toàn bộ nguồn thu từ hoạt động này sau khi chi trả thưởng và các chi phí vận hành sẽ được nộp vào ngân sách nhà nước.
+                    </p>
+                    <p>
+                        Số tiền này được dùng để xây dựng các công trình công cộng như trường học, bệnh viện, cầu cống và các chương trình an sinh xã hội cho người nghèo tại địa phương. Đúng như khẩu hiệu <em class="text-amber-300">Xổ số kiến thiết - Ích nước lợi nhà</em>, mỗi tấm vé bà con mua chính là một viên gạch nhỏ góp phần xây dựng quê hương Khánh Hòa thêm giàu đẹp.
+                    </p>
+
+                    <!-- H2 Section 5 -->
+                    <h2 class="text-xl sm:text-2xl font-bold text-white pt-4 border-t border-slate-800/80 flex items-center gap-2.5">
+                        <span class="w-1.5 h-6 bg-amber-400 rounded-full inline-block"></span>
+                        Kết luận về việc theo dõi kết quả trực tuyến
+                    </h2>
+                    <p>
+                        Việc cập nhật kết quả Xổ Số Khánh Hòa liên tục qua các nền tảng số không chỉ giúp bà con tiết kiệm thời gian mà còn đảm bảo tính chuẩn xác và minh bạch cao. Với giao diện tối giản, tốc độ tải trang nhanh và thông tin được cập nhật theo thời gian trực tiếp từ trường quay, bà con có thể hoàn toàn yên tâm khi tra cứu kết quả hàng ngày.
+                    </p>
+                    <p>
+                        Đừng quên truy cập thường xuyên vào Xổ số Đại Phát để nắm bắt những thông tin mới nhất về lịch mở thưởng cũng như lịch sử kết quả nhiều kỳ của đài Khánh Hòa. Hy vọng bà con sẽ luôn tìm thấy niềm vui và sự thoải mái khi đồng hành cùng các sản phẩm xổ số truyền thống hợp pháp của nước nhà.
+                    </p>
+                    <p>
+                        Mọi thông tin chi tiết và phản hồi bà con có thể tham khảo thêm tại website Xổ số Đại Phát.
+                    </p>
+
+                    <!-- Hashtags -->
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-xs text-amber-400 font-medium">#XoSoKhanhHoa</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-xs text-amber-400 font-medium">#XSKH</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-xs text-amber-400 font-medium">#KetQuaXoSoKhanhHoa</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-xs text-amber-400 font-medium">#XSMT</span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-xs text-amber-400 font-medium">#XoSoDaiPhat</span>
+                    </div>
+
+                    <!-- Read More Link -->
+                    <div class="pt-4">
+                        <a href="https://zepodcast.com/forums/users/michaelryan03/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm text-slate-950 bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 transition shadow-lg shadow-amber-500/20">
+                            <span>Xem thêm</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Author Signature & Like -->
+                <div class="pt-6 border-t border-slate-800/80 flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <img src="https://sf-static.upanhlaylink.com/img/image_2026100959b871c14827a471570188c38fe7108c.jpg" alt="Michael Ryan" class="w-10 h-10 rounded-full border border-amber-500/50">
+                        <div>
+                            <span class="block text-sm font-bold text-white">Michael Ryan</span>
+                            <span class="block text-xs text-slate-400">Tác giả & Cập nhật viên</span>
+                        </div>
+                    </div>
+                    <button id="like-btn" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-amber-400 hover:border-amber-500/30 transition text-sm">
+                        <i class="fa-regular fa-heart text-amber-500"></i>
+                        <span id="like-count">186</span> Thích
+                    </button>
+                </div>
+            </article>
+
+            <!-- Sidebar Widget (4 Cols) -->
+            <aside class="lg:col-span-4 space-y-6">
+                
+                <!-- Countdown Card for XSKH (Wednesday & Sunday 17:15) -->
+                <div class="glass-panel rounded-3xl p-6 border border-slate-800/80 relative overflow-hidden space-y-6">
+                    <div class="flex items-center justify-between">
+                        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                            LỊCH QUAY XSKH
+                        </span>
+                        <span class="text-xs text-slate-400">Thứ 4 & CN</span>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold text-white mb-1">Xổ Số Khánh Hòa</h3>
+                        <p class="text-xs text-slate-400">Khu vực Xổ Số Miền Trung</p>
+                    </div>
+
+                    <!-- Highlighted Time Box -->
+                    <div class="p-4 rounded-2xl bg-gradient-to-br from-amber-950/40 to-slate-900 border border-amber-500/30 text-center space-y-1">
+                        <span class="text-xs uppercase tracking-wider text-amber-300 font-semibold">Khung giờ mở thưởng</span>
+                        <div class="text-3xl font-black text-amber-400 tracking-tight gold-gradient-text">
+                            17:15 - 17:35
+                        </div>
+                        <p class="text-[11px] text-slate-400">Thứ Tư & Chủ Nhật hàng tuần</p>
+                    </div>
+
+                    <!-- Dynamic Countdown Clock -->
+                    <div class="space-y-2">
+                        <div class="flex items-center justify-between text-xs text-slate-400">
+                            <span>Đếm ngược kỳ quay XSKH tiếp theo:</span>
+                        </div>
+                        <div class="grid grid-cols-4 gap-2 text-center" id="countdown-timer">
+                            <div class="bg-slate-900 p-2 rounded-xl border border-slate-800">
+                                <span class="block text-lg font-bold text-white" id="cd-days">00</span>
+                                <span class="text-[10px] text-slate-500">Ngày</span>
+                            </div>
+                            <div class="bg-slate-900 p-2 rounded-xl border border-slate-800">
+                                <span class="block text-lg font-bold text-white" id="cd-hours">00</span>
+                                <span class="text-[10px] text-slate-500">Giờ</span>
+                            </div>
+                            <div class="bg-slate-900 p-2 rounded-xl border border-slate-800">
+                                <span class="block text-lg font-bold text-white" id="cd-mins">00</span>
+                                <span class="text-[10px] text-slate-500">Phút</span>
+                            </div>
+                            <div class="bg-slate-900 p-2 rounded-xl border border-slate-800">
+                                <span class="block text-lg font-bold text-amber-400" id="cd-secs">00</span>
+                                <span class="text-[10px] text-slate-500">Giây</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Office Info -->
+                    <div class="p-4 rounded-2xl bg-slate-900/70 border border-slate-800 space-y-2 text-xs text-slate-300">
+                        <div class="font-bold text-amber-400 flex items-center gap-1.5">
+                            <i class="fa-solid fa-building"></i>
+                            <span>Trụ sở XSKT Khánh Hòa</span>
+                        </div>
+                        <p class="text-slate-400 leading-relaxed">
+                            Số 03 Yersin, Phường Nha Trang, Tỉnh Khánh Hòa
+                        </p>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <!-- Related Articles Section -->
+        <section id="bai-viet-lien-quan" class="space-y-6">
+            <div class="flex items-center justify-between border-b border-slate-800/80 pb-4">
+                <div>
+                    <h2 class="text-2xl font-bold text-white flex items-center gap-2.5">
+                        <i class="fa-solid fa-newspaper text-amber-400 text-xl"></i>
+                        <span>Bài Viết Liên Quan</span>
+                    </h2>
+                    <p class="text-xs text-slate-400 mt-1">Các bài chia sẻ hữu ích khác từ Michael Ryan</p>
+                </div>
+                <a href="https://michaelryan035.web.app/" class="text-xs font-semibold text-amber-400 hover:text-amber-300 transition flex items-center gap-1">
+                    <span>Trang chủ</span>
+                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                </a>
+            </div>
+
+            <!-- Related Articles Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Related Article 1 -->
+                <a href="https://michaelryan035.web.app/xo-so-mien-nam-thu-6-hang-tuan-don-xem-ket-qua-don-gian-de-theo-doi.html" class="glass-card rounded-2xl overflow-hidden border border-slate-800/80 hover:border-amber-500/50 transition-all duration-300 flex flex-col group">
+                    <div class="relative aspect-video w-full overflow-hidden bg-slate-900">
+                        <img src="https://sf-static.upanhlaylink.com/img/image_202610212f58fb69b149ba50a508361d041842f5.jpg" 
+                             alt="Xổ Số Miền Nam Thứ 6 hàng tuần: Đón xem kết quả đơn giản, dễ theo dõi" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-amber-500 text-slate-950 text-[11px] font-bold shadow">
+                            Miền Nam Thứ 6
+                        </span>
+                    </div>
+
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2 text-xs text-slate-400">
+                                <span class="text-amber-400 font-semibold"><i class="fa-regular fa-folder mr-1"></i>Xổ Số Miền Nam</span>
+                                <span>•</span>
+                                <span>Thứ 6 hàng tuần</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-amber-300 transition-colors line-clamp-2">
+                                Xổ Số Miền Nam Thứ 6 hàng tuần: Đón xem kết quả đơn giản, dễ theo dõi
+                            </h3>
+                            <p class="text-xs text-slate-300 line-clamp-3 leading-relaxed">
+                                Cập nhật lịch mở thưởng các đài Vĩnh Long, Bình Dương, Trà Vinh vào khung giờ vàng 16h10 - 16h35 cùng cơ cấu giải thưởng chi tiết.
+                            </p>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs">
+                            <span class="text-slate-400 font-medium">Tác giả: <strong class="text-slate-200">Michael Ryan</strong></span>
+                            <span class="text-amber-400 font-semibold group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">
+                                Đọc bài viết <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Related Article 2 -->
+                <a href="https://michaelryan035.web.app/cap-nhat-ket-qua-xo-so-binh-dinh-de-dang-tren-desktop.html" class="glass-card rounded-2xl overflow-hidden border border-slate-800/80 hover:border-amber-500/50 transition-all duration-300 flex flex-col group">
+                    <div class="relative aspect-video w-full overflow-hidden bg-slate-900">
+                        <img src="https://cdn.upanhlaylink.com/i/uywBRSW4.jpg" 
+                             alt="Cập nhật kết quả Xổ Số Bình Định dễ dàng trên desktop" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-amber-500 text-slate-950 text-[11px] font-bold shadow">
+                            Bình Định Thứ 5
+                        </span>
+                    </div>
+
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2 text-xs text-slate-400">
+                                <span class="text-amber-400 font-semibold"><i class="fa-regular fa-folder mr-1"></i>Xổ Số Miền Trung</span>
+                                <span>•</span>
+                                <span>Thứ 5 hàng tuần</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-amber-300 transition-colors line-clamp-2">
+                                Cập nhật kết quả Xổ Số Bình Định dễ dàng trên desktop
+                            </h3>
+                            <p class="text-xs text-slate-300 line-clamp-3 leading-relaxed">
+                                Tối ưu trải nghiệm theo dõi kết quả Xổ Số Bình Định trực tiếp lúc 17h15 chiều Thứ Năm trên màn hình máy tính rõ nét, mượt mà.
+                            </p>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs">
+                            <span class="text-slate-400 font-medium">Tác giả: <strong class="text-slate-200">Michael Ryan</strong></span>
+                            <span class="text-amber-400 font-semibold group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">
+                                Đọc bài viết <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="border-t border-slate-800/80 bg-slate-950/80 py-8 text-slate-400 mt-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="text-xs text-slate-500">&copy; 2026 Michael Ryan. All rights reserved.</p>
+
+            <!-- Social Favicon Links -->
+            <div class="flex items-center space-x-3">
+                <a href="https://michaelryan03.github.io/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 transition" title="GitHub">
+                    <img src="https://www.google.com/s2/favicons?domain=github.com&sz=64" alt="GitHub" class="w-4 h-4">
+                </a>
+                <a href="https://michaelryan-03.netlify.app/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 transition" title="Netlify">
+                    <img src="https://www.google.com/s2/favicons?domain=netlify.com&sz=64" alt="Netlify" class="w-4 h-4">
+                </a>
+                <a href="https://michaelryan.codeberg.page/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 transition" title="Codeberg">
+                    <img src="https://www.google.com/s2/favicons?domain=codeberg.org&sz=64" alt="Codeberg" class="w-4 h-4">
+                </a>
+                <a href="https://michaelryan03.framer.website/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 transition" title="Framer">
+                    <img src="https://www.google.com/s2/favicons?domain=framer.com&sz=64" alt="Framer" class="w-4 h-4">
+                </a>
+                <a href="https://www.pinterest.com/michaelryan03" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 transition" title="Pinterest">
+                    <img src="https://www.google.com/s2/favicons?domain=pinterest.com&sz=64" alt="Pinterest" class="w-4 h-4">
+                </a>
+                <a href="https://michaelryan.michaelryan03.workers.dev/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 transition" title="Cloudflare Workers">
+                    <img src="https://www.google.com/s2/favicons?domain=workers.cloudflare.com&sz=64" alt="Cloudflare Workers" class="w-4 h-4">
+                </a>
+                <a href="https://michaelryan.pages.dev/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 transition" title="Cloudflare Pages">
+                    <img src="https://www.google.com/s2/favicons?domain=workers.cloudflare.com&sz=64" alt="Cloudflare Pages" class="w-4 h-4">
+                </a>
+                <a href="https://gitlab.com/michaelryan03" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 transition" title="GitLab">
+                    <img src="https://www.google.com/s2/favicons?domain=gitlab.com&sz=64" alt="GitLab" class="w-4 h-4">
+                </a>
+                <a href="https://michael-ryan03.onrender.com/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 transition" title="Render">
+                    <img src="https://www.google.com/s2/favicons?domain=render.com&sz=64" alt="Render" class="w-4 h-4">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Embedded Interactive JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // Mobile Menu Toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileBtn && mobileMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+
+            // Toast Notification Helper
+            function showToast(message) {
+                const container = document.getElementById('toast-container');
+                if (!container) return;
+
+                const toast = document.createElement('div');
+                toast.className = 'pointer-events-auto px-4 py-3 rounded-xl shadow-2xl text-xs font-semibold flex items-center gap-2 border transition-all duration-300 transform translate-y-2 opacity-0 bg-slate-900 text-amber-400 border-amber-500/40';
+                
+                toast.innerHTML = `
+                    <i class="fa-solid fa-circle-check text-amber-400"></i>
+                    <span>${message}</span>
+                `;
+
+                container.appendChild(toast);
+
+                setTimeout(() => {
+                    toast.classList.remove('translate-y-2', 'opacity-0');
+                }, 10);
+
+                setTimeout(() => {
+                    toast.classList.add('translate-y-2', 'opacity-0');
+                    setTimeout(() => toast.remove(), 300);
+                }, 3000);
+            }
+
+            // Interactive Like Button
+            const likeBtn = document.getElementById('like-btn');
+            const likeCountEl = document.getElementById('like-count');
+            let liked = false;
+            let count = 186;
+
+            if (likeBtn && likeCountEl) {
+                likeBtn.addEventListener('click', () => {
+                    if (!liked) {
+                        count++;
+                        liked = true;
+                        likeBtn.classList.add('text-amber-400', 'border-amber-500/50', 'bg-amber-500/10');
+                        likeBtn.querySelector('i').classList.replace('fa-regular', 'fa-solid');
+                        showToast('Cảm ơn bạn đã yêu thích bài viết của Michael Ryan!');
+                    } else {
+                        count--;
+                        liked = false;
+                        likeBtn.classList.remove('text-amber-400', 'border-amber-500/50', 'bg-amber-500/10');
+                        likeBtn.querySelector('i').classList.replace('fa-solid', 'fa-regular');
+                    }
+                    likeCountEl.textContent = count;
+                });
+            }
+
+            // Countdown to Next Wednesday (3) or Sunday (0) at 17:15
+            function updateCountdown() {
+                const now = new Date();
+                const drawDays = [0, 3]; // Sunday and Wednesday
+                let nearestTarget = null;
+
+                for (let offset = 0; offset <= 7; offset++) {
+                    const candidate = new Date(now);
+                    candidate.setDate(now.getDate() + offset);
+                    candidate.setHours(17, 15, 0, 0);
+
+                    if (drawDays.includes(candidate.getDay()) && candidate > now) {
+                        nearestTarget = candidate;
+                        break;
+                    }
+                }
+
+                if (!nearestTarget) return;
+
+                const diff = nearestTarget - now;
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                const mins = Math.floor((diff / 1000 / 60) % 60);
+                const secs = Math.floor((diff / 1000) % 60);
+
+                document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+                document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+                document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+                document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+            }
+
+            setInterval(updateCountdown, 1000);
+            updateCountdown();
+        });
+    </script>
+</body>
+</html>
